@@ -1,0 +1,8 @@
+config:
+  security:
+    oauth:
+      jwt:
+        key: Doc-std_aPP*
+        client: wsStdDoc
+        secret: std-doc-origamigt
+        time: 216000
